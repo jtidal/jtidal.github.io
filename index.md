@@ -2,11 +2,11 @@
 layout: default
 title: Welcome to City Tech Library 
 ---
-<!--
-<div class="alert alert-success" role="alert">
-  Your feedback matters! <a href="https://jtidal.github.io/comments.html">How can we improve the City Tech Library</a>?
+
+<div class="alert alert-danger" role="alert">
+  <bold>Closure:</bold> The library will be closed on Friday, November 20th and Saturday, November 21st.?
 </div>
--->
+
 
 <div class="row">
 <h2 class="embolden">Ursula C. Schwerin Library</h2>
