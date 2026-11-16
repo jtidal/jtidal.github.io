@@ -4,7 +4,7 @@ title: Welcome to City Tech Library
 ---
 
 <div class="alert alert-danger" role="alert">
-  <bold>Closure:</bold> The library will be closed on Friday, November 20th and Saturday, November 21st.?
+  <strong>Closure:</strong> The library will be closed on Friday, November 20th and Saturday, November 21st.
 </div>
 
 
