@@ -3,17 +3,10 @@ layout: default
 title: Welcome to City Tech Library 
 ---
 
-<div class="alert alert-dismissible">
-    <button type="button" class="btn-close" 
-            data-bs-dismiss="alert">
-    </button>
-</div>
-
 <div class="alert alert-success alert-dismissible">
+  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
 	  <strong>Poll:</strong> Students! How should we spend #GivingTuesday funds? <a href="https://citytech-cuny.libwizard.com/f/givingtuesday2026" target="_blank">Let us know</a>!
-  <a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
 </div>
-
 
 <div class="row">
 <h2 class="embolden">Ursula C. Schwerin Library</h2>
