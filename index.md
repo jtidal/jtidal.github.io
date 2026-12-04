@@ -3,8 +3,9 @@ layout: default
 title: Welcome to City Tech Library 
 ---
 
-<div class="alert alert-danger" role="alert">
-  <strong>Closure:</strong> The library will be closed on Friday, November 20th and Saturday, November 21st.
+<div class="alert alert-success alert-dismissible">
+  <a href="#" class="close" data-dismiss="alert" aria-label="close">&times;</a>
+  <strong>Poll:</strong> Students! How should we spend #GivingTuesday funds? <a href="https://citytech-cuny.libwizard.com/f/givingtuesday2026" target="_blank">Let us know</a>!
 </div>
 
 
