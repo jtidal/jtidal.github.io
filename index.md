@@ -3,6 +3,13 @@ layout: default
 title: Welcome to City Tech Library 
 ---
 
+<div class="alert danger alert-dismissible">
+  <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+	  <strong>Thurs. 12/9:</strong><a href="https://openlab.citytech.cuny.edu/library/anticipated-issues-for-remote-access-to-online-library-resources-december-10-between-10am-and-2pm/">Access to databases may be disrupted between 10am and 2pm</a>.
+</div>
+
+Thursday, December 10th between 10am and 2pm
+
 <div class="alert alert-success alert-dismissible">
   <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
 	  <strong>Poll:</strong> Students! How should we spend #GivingTuesday funds? <a href="https://citytech-cuny.libwizard.com/f/givingtuesday2026" target="_blank">Let us know</a>!
